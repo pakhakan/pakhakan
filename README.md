@@ -22,6 +22,9 @@
 
 <!-- İstatistik Kartları -->
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pakhakan&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=issues,prs" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pakhakan&layout=compact&theme=tokyonight" alt="Top Languages" />
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pakhakan&show_icons=true&theme=tokyonight)](https://github.com/pakhakan)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pakhakan&layout=compact&theme=tokyonight)](https://github.com/pakhakan)
+
 </div>
