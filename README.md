@@ -22,6 +22,6 @@
 
 <!-- İstatistik Kartları -->
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KULLANICI_ADIN&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=issues,prs" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KULLANICI_ADIN&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=pakhakan&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=issues,prs" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pakhakan&layout=compact&theme=tokyonight" alt="Top Languages" />
 </div>
