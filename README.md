@@ -20,11 +20,4 @@
 
 <br><br>
 
-<!-- İstatistik Kartları -->
-<div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pakhakan&show_icons=true&theme=tokyonight)](https://github.com/pakhakan)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pakhakan&layout=compact&theme=tokyonight)](https://github.com/pakhakan)
-
-</div>
